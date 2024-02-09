@@ -1,0 +1,1 @@
+Reading this wiki is recommended before using GhostUtil
