@@ -4,7 +4,7 @@ local gme = require "ghostutil.Game"
 An addon to `FunkinLua`
 
 # Tweens
-## doTweenScale(tags:Array[String]|String, var:String, values:Array[Float]|Float, duration:Float, ?ease:Float) -> Void
+## doTweenScale(tags:Array\<String\>|String, var:String, values:Array\<Float\>|Float, duration:Float, ?ease:Float) -> Void
 ### Tweens the object's scale
 * `tags`: The tags for both axis' respective functions. Used for cancelling the tween and `onTweenCompleted`. If `String` is used instead, tag will be `tag + "scalex" / "scaley"`
 * `var`: The object to tween
@@ -27,7 +27,7 @@ function onTweenCompleted(tag)
 end
 ```
 
-## doTweenPosition(tags:Array[String]|String, var:String, values:Array[Float]|Float, duration:Float, ?ease:Float) -> Void
+## doTweenPosition(tags:Array\<String\>|String, var:String, values:Array\<Float\>|Float, duration:Float, ?ease:Float) -> Void
 ### Tweens the position of an object
 * `tags`: The tags for both axis' respective functions. Used for cancelling the tween and `onTweenCompleted`. If `String` is used instead, tag will be `tag + "x" / "y"`
 * `var`: The object to tween
@@ -48,7 +48,7 @@ end
 ```
 
 # General
-## setPosition(obj:String, pos:Array[Float]) -> Void
+## setPosition(obj:String, pos:Array\<Float\>) -> Void
 ### Sets the object position to the target value
 * `obj`: Object
 * `pos`: New position
@@ -58,7 +58,7 @@ end
 gme.setPosition("dad", {100, 300})
 ```
 
-## getPosition(obj:String) -> Array[X, Y]
+## getPosition(obj:String) -> Array -> {x, y}
 ### Returns an object's position in a table.
 * `obj`: Object
 
@@ -67,7 +67,7 @@ gme.setPosition("dad", {100, 300})
 gme.setPosition("dad", {gme.getPosition("boyfriend").x, gme.getPosition("boyfriend").y})
 ```
 
-## setOrigin(obj:String, pos:Array[Float]) -> Void
+## setOrigin(obj:String, pos:Array\<Float\>) -> Void
 ### Sets an object's origin position
 * `obj`: Object
 * `pos`: New origin
@@ -83,7 +83,7 @@ gme.setPosition("dad", {gme.getPosition("boyfriend").x, gme.getPosition("boyfrie
 centerOrigin("boyfriend")
 ```
 
-## getOrigin(obj:String) -> Array[X, Y]
+## getOrigin(obj:String) -> Array -> {x, y}
 ### Returns the origin position of an object
 * `obj`: Object
 
@@ -123,7 +123,7 @@ gme.luaInstanceExists("coolGraphic")
 ## getAccuracy() -> Float
 ### Fetches the current accuracy. Return -> (00.00) Decimals is limited to two digits only.
 
-## getObjectScale(obj:String) -> Array[X, Y] 
+## getObjectScale(obj:String) -> Array -> {x, y} 
 ### scaleObject exists but how do we get the scale the fast way?
 * `obj`: Object
 
@@ -163,7 +163,7 @@ function onCreatePost()
 end
 ```
 
-## callMethod(func:String, ?args:Array[Dynamic]) -> Void
+## callMethod(func:String, ?args:Array\<Dynamic\>) -> Void
 ### Calls a method/function from the PlayState instance
 * `func`: The method/function to call
 * `args`: The arguments; can be as many as the function needs
@@ -176,7 +176,7 @@ function onCreatePost()
 end
 ```
 
-## callMethodFromClass(className:String, func:String, ?args:Array[Dynamic]) -> Void
+## callMethodFromClass(className:String, func:String, ?args:Array\<Dynamic\>) -> Void
 ### Calls a method/function from the `className` instance
 * `className`: The class name. Packages is not needed.
 * `func`: The method/function to call
@@ -190,7 +190,7 @@ function onCreatePost()
 end
 ```
 
-## startTween(tag:String, var:String, values:Array[Dynamic], duration:Float, ?options:Array[Dynamic]) -> Void
+## startTween(tag:String, var:String, values:Array\<Dynamic\>, duration:Float, ?options:Array\<Dynamic\>) -> Void
 ### Starts.. a tween
 * `tag`: Used for cancelling the tween and onTweenCompleted()
 * `var`: The variable / object to tween
