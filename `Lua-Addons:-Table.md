@@ -1,8 +1,9 @@
 ```lua
 local table = require "ghostutil.lua-addons.table"
 ```
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/lua-addons/table.lua)</sup>
 
-## findpos(tbl:Table, val:Dynamic)
+## indexOf(tbl:Table, val:Dynamic)
 ### Finds the pos of a certain value in a table. If fails, returns 0
 * `tbl`: Table
 * `val`: Value to find
