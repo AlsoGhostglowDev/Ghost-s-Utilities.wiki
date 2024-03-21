@@ -1,6 +1,7 @@
 ```lua
-local utl = require "ghostutil.Util"
+local utl = require "ghostutil.util"
 ```
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/util.lua)</sup>
 
 # Tweens
 ## doTweenNumber(tag:String, from:Float, to:Float, duration:Float, ease:String) -> Void
@@ -12,7 +13,7 @@ local utl = require "ghostutil.Util"
 * `ease`: **[FlxEase](https://api.haxeflixel.com/flixel/tweens/FlxEase.html)**
 
 # Functions
-## switch(case, cases)
+## switch(case:Dynamic, cases:Map\<String, Function\>)
 ### `switch` function from Haxe
 
 ### Example:
@@ -33,7 +34,7 @@ function onCreatePost()
 end
 ```
 
-## runLuaFromFile(file:String) -> fun():Null
+## runCodeFromFile(file:String) -> fun():Null
 ### Runs a lua code from a file 
 * `file`: File path (starts from `./mods/`), must include the extension
 
@@ -49,7 +50,7 @@ debugPrint("hello hi")
 **Script:**
 ```lua
 function onCreatePost()
-    utl.runLuaFromFile("code/hi.lua")
+    utl.runCodeFromFile("code/hi.lua")
     -- prints "hello hi"
 end
 ```
