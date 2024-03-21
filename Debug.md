@@ -1,6 +1,7 @@
 ```lua
-local dbg = require "ghostutil.Debug"
+local dbg = require "ghostutil.debug"
 ```
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/debug.lua)</sup>
 
 # Variables
 * `logs`:Array[String] - Stores all the messages from debug.log
