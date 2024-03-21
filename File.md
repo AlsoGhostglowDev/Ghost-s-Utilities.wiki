@@ -1,6 +1,7 @@
 ```lua
-local file = require "ghostutil.File"
+local file = require "ghostutil.file"
 ```
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/file.lua)</sup>
 
 ## getFileContent(file:String, root:String, ?usingModFolder:Bool) -> String
 ### Gets the content of a file
