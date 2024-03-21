@@ -1,6 +1,7 @@
 ```lua
-local mdc = require "ghostutil.Modcharts"
+local mdc = require "ghostutil.modcharts"
 ```
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/modcharts.lua)</sup>
 
 ### For eases, check out [FlxEase](https://api.haxeflixel.com/flixel/tweens/FlxEase.html)
 
