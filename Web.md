@@ -1,9 +1,11 @@
 ```lua
-local web = require "ghostutil.Web"
+local web = require "ghostutil.web"
 ```
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/web.lua)</sup>
+
 ### Funfact: This is the smallest class in Ghostutil
 
-# getDataFromWebsite(website:String) -> String
+## getDataFromWebsite(website:String) -> String
 ### Gets data from a website and returns it as a string.
 
 * `website`: The website url you want to grab data from
@@ -15,7 +17,7 @@ function onCreatePost()
 end
 ```
 
-# browserLoad(website:String) -> Void
+## browserLoad(website:String) -> Void
 ### Loads up a website and sends you to it.
 
 * `website`: The website url
