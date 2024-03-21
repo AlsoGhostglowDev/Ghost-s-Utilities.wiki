@@ -1,13 +1,15 @@
 ```lua
-local wnd = require "ghostutil.Window"
+local wnd = require "ghostutil.window"
 ```
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/window.lua)</sup>
+
 ### Funfact: This is the biggest class in GhostUtil
 *This was not fun to make*
 
 ### For eases, check out [FlxEase](https://api.haxeflixel.com/flixel/tweens/FlxEase.html)
 
 # Variables
-* `defaultDimensions`:Array[Int] = 
+* `defaultDimensions`:Array\<Int\> = 
 ```lua
 {
     width = 1280, 
@@ -42,7 +44,7 @@ wnd.windowTweenX("windowx", 780, 3, "expoOut")
 wnd.windowTweenY("windowy", 525, 3, "expoOut")
 ```
 
-## windowTweenPosition(tag:String, value:Array[Float]|Float, duration:Float, ?ease:String) -> Void
+## windowTweenPosition(tag:String, value:Array\<Float\>|Float, duration:Float, ?ease:String) -> Void
 ### Tweens the Application Y Position
 * `tag`: For pausing/resuming, cancelling and for `onTweenCompleted()`
 * `value`: The window's target y position. If the values are both the same, use `Float` instead. 
@@ -74,7 +76,7 @@ wnd.tweenToCenter("centerwindow", "xy", 3, "expoOut")
 wnd.tweenToCenter("centerwindow", "x", 3, "expoOut")
 ```
 
-## tweenResizeTo(tag:String, dimensions:Array[Float]|Float, duration:Float, ?ease:String) -> Void
+## tweenResizeTo(tag:String, dimensions:Array\<Float\>|Float, duration:Float, ?ease:String) -> Void
 ### Tweens the Application size
 * `tag`: For pausing/resuming, cancelling and for `onTweenCompleted()`
 * `dimensions`: The width and height in table. If both values are the same, use `Float` instead.
@@ -134,7 +136,7 @@ end
 wnd.close()
 ```
 
-## setPosition(position:Array[Float]|Float) -> Void
+## setPosition(position:Array\<Float\>|Float) -> Void
 ### Sets the window's position
 * `position`: The new position in a table. If both values are the same, use `Float` instead.
 
@@ -156,7 +158,7 @@ wnd.setPosition(10)
 wnd.screenCenter("xy")
 ```
 
-## resizeTo(dimensions:Array[Float]|Float) -> Void
+## resizeTo(dimensions:Array\<Float\>|Float) -> Void
 ### Resizes the window to a certain height and width.
 Self-explanatory. If both values are the same, use `Float` instead.
 
@@ -192,7 +194,7 @@ wnd.changeTitle("Friday Night Funkin': Testing Ghost's Utilities")
 ### Example: 
 Should be self-explanatory
 
-## createWindow(windowName:String, ?attributes:Array[Dynamic], ?closeOnDestroy:Bool = true) -> Void
+## createWindow(windowName:String, ?attributes:Array\<Dynamic\>, ?closeOnDestroy:Bool = true) -> Void
 ### Creates a new window
 * `windowName`: Used for accessing the new window in `runHaxeCode`.
 * `attributes`: The attributes for the new window. (All values are optional)
