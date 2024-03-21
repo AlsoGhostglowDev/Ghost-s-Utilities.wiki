@@ -1,6 +1,8 @@
 ```lua
-local outdate = require "ghostutil.OutdateHandler"
+local outdate = require "ghostutil.outdate-handler"
 ```
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/outdate-handler.lua)</sup>
+
 Thanks to galactic_2005 for inspiring this idea to me for GhostUtil
 Check out **[PEModUtils](https://github.com/galactic2005/PEModUtils)**
 
