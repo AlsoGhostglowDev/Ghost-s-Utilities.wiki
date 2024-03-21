@@ -1,6 +1,8 @@
 ```lua
-local gme = require "ghostutil.Game"
+local gme = require "ghostutil.game"
 ```
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/game.lua)</sup>
+
 An addon to `FunkinLua`
 
 # Tweens
@@ -40,14 +42,87 @@ end
 ### Example:
 ```lua
 function onCreatePost()
-    doTweenPosition("ohgodno", "dad", {
-        gme.getPosition("boyfriend").x + getProperty("boyfriend.offset.x") - 75,
-        gme.getPosition("boyfriend").y + getProperty("boyfriend.offset.y") + getProperty("boyfriend.width") / 2.15
+    doTweenPosition("posTwn", "boyfriend", {
+        gme.getPosition('dad').x, gme.getPosition('dad').y
     })
 end
 ```
 
+## noteTweenScale(tags:Array\<String\>|String, note:Int, vals:Array\<String\>|Float, duration:Float, ease:String) -> Void
+### Tweens the scale of the strums and their respective notes'
+* `tags`: The tags for both axis' respective functions. Used for cancelling the tween and `onTweenCompleted`. If `String` is used instead, tag will be `tag + "x" / "y"`
+* `note`: 0 to 3 is the opponent's notes respectively and 4 to 7 is the player's notes respectively
+* `vals`: The target values for the tween. If both values are the same, use `Float` instead.
+* `duration`: The time it takes to complete the tween
+* `ease`: FlxEase
+
 # General
+## setCamFilters(cam:String, filters:Array<String>, uniformValues:Array\<Array\<Dynamic\>\>)
+### Sets up filters to use on the camera <span style="color:red">**(WARNING: MAY CRASH ON USAGE.)**</span>
+* `cam`: Can be 'hud', 'camHUD', 'camGame', etc.
+* `filters`: The list of filters you want to apply (the file name from `mods/shaders`)
+* `uniformValues`: The uniform values to set on setup
+
+### Example:
+```lua
+gme.setCamFilters('camGame', {'vcr', 'chromatic-aberration'}, {
+    { -- vcr
+        {'float', 'iTime', 0} -- {type, uniform, value}
+    },
+    { -- chromatic aberration
+        {'float', 'strength', 0.02}
+    }
+
+    -- variables like iTime is automatically set. you just need to add the initialization (like how vcr did)
+})
+```
+
+## removeCamFilters(cam:String):Void
+### Pretty self-explanatory.. removes all the filters in a camera
+
+## makeGradient(sprite:String, dimensions:Array\<Float\>|Float, colors:Array<String>, ?chunkSize:Float = 1, ?rotation:Float = 90, interpolate:Bool = true)
+### Makes a gradient using FlxGradient
+* `sprite`: Sprite tag
+* `dimensions`: The dimensions, the width and height. If both values are equal then use `Float` instead.
+* `colors`: Gradient color's
+* `chunkSize`: Recommended to leave it as 1. If you want an old-styled gradient, then set the values higher :3
+* `rotation`: The rotation, default to up-to-down (90)
+* `interpolate`: Interpolate the colours? True uses RGB interpolation, false uses linear RGB
+
+### Example:
+```lua
+makeLuaSprite('coolGrad', '', 200, 200)
+gme.makeGradient('coolGrad', {400, 400}, {'FF0000', '00FF00'}) -- unpleasant gradient
+setObjectCamera('coolGrad', 'hud')
+addLuaSprite('coolGrad', true)
+```
+
+## makeLuaCharacter(tag:String, json:String, positions:Array\<Float\>|Float, noteType:String, isPlayer:Bool)
+### Makes a new character
+* `tag`: The tag so you access it using get|setVar / get|setProperty, and others later
+* `json`: Character's json name
+* `positions`: The positions for the character
+* `noteType`: The note type that makes character sing (also detects if it's a opponent/player note based on `isPlayer` argument, notes with the noAnimation property also makes the character not sing)
+* `isPlayer`: Is it a player? 
+
+### Example:
+```lua
+gme.makeLuaCharacter('pico', 'pico-player', {gme.getPosition('boyfriend').x + 200, gme.getPosition('boyfriend').y + 50}, 'Pico Note', true)
+```
+
+## applyTextMarkups(tag:String, text:String, colors:Array<String>, seperators:Array<String>)
+### Applies markup to a text (no shit)
+* `tag`: Text object tag
+* `text`: New text
+* `colors`: Colors for the respective seperators
+* `seperators`: Seperators for the respective colors
+
+### Example:
+```lua
+gme.applyTextMarkups('scoreTxt', 'Score: &'.. getProperty('songScore') .. '& | Misses: $'.. getProperty('songMisses') ..'$', {'FFFF00', 'FF0000'}, {'&', '$'})
+-- makes the scores' numbers yellow and misses' numbers red
+```
+
 ## setPosition(obj:String, pos:Array\<Float\>) -> Void
 ### Sets the object position to the target value
 * `obj`: Object
@@ -58,7 +133,7 @@ end
 gme.setPosition("dad", {100, 300})
 ```
 
-## getPosition(obj:String) -> Array -> {x, y}
+## getPosition(obj:String) -> Array\<x, y\>
 ### Returns an object's position in a table.
 * `obj`: Object
 
@@ -83,7 +158,7 @@ gme.setPosition("dad", {gme.getPosition("boyfriend").x, gme.getPosition("boyfrie
 centerOrigin("boyfriend")
 ```
 
-## getOrigin(obj:String) -> Array -> {x, y}
+## getOrigin(obj:String) -> Array\<x, y\>
 ### Returns the origin position of an object
 * `obj`: Object
 
@@ -123,7 +198,7 @@ gme.luaInstanceExists("coolGraphic")
 ## getAccuracy() -> Float
 ### Fetches the current accuracy. Return -> (00.00) Decimals is limited to two digits only.
 
-## getObjectScale(obj:String) -> Array -> {x, y} 
+## getObjectScale(obj:String) -> Array\<x, y\>
 ### scaleObject exists but how do we get the scale the fast way?
 * `obj`: Object
 
@@ -213,7 +288,7 @@ function onCreatePost()
         y = getProperty("dad.y") + 65,
         alpha = 0.75
     }, 2, {
-        type = "pingpong", -- The cool pingpong type
+        type = "PINGPONG", -- The cool PINGPONG type
         ease = "expoOut" -- Your normal ease
     })
 end
