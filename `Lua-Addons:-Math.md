@@ -1,6 +1,8 @@
 ```lua
 local math = require "ghostutil.lua-addons.math"
 ```
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/lua-addons/math.lua)</sup>
+
 # Variables
 * `epsilon` = `0.0000001`
 * `max_int` = `0x7FFFFFFF`
