@@ -1,10 +1,14 @@
 ```lua
-local pc = require "ghostutil.Desktop"
+local pc = require "ghostutil.desktop"
 ```
-### WARNING: Some of these functions are super dangerous and could harm your system if you don't use them with caution! Please use with care.
-### (GhostGlowDev, T-Bar, and the GhostUtil Contributors is NOT responsible for any harm done to any computer as a result of using these functions without care)
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/desktop.lua)</sup>
 
-# runCMDCode(codeToRun:String) -> Void
+### Wiki made by [TBar09](https://github.com/TBar09)
+
+### WARNING: Some of these functions are super dangerous and could harm your system if you don't use them with caution! Please use with care.
+### (GhostglowDev, T-Bar, and the GhostUtil Contributors is NOT responsible for any harm done to any computer as a result of using these functions without care)
+
+## runCMDCode(codeToRun:String) -> Void
 ### Runs a Command Prompt (CMD) code.
 
 * `codeToRun`: the Command Prompt code you want to run.
@@ -16,7 +20,7 @@ function onCreatePost()
 end
 ```
 
-# runNircmdCode(codeToRun:String, includeNircmdTag:Bool) -> Void
+## runNircmdCode(codeToRun:String, includeNircmdTag:Bool) -> Void
 ### Runs Nircmd code (use with care please).
 
 * `codeToRun`: the Nircmd code you want to run (must include "nircmd.exe " at the beginning)
@@ -31,7 +35,7 @@ function onSongStart()
 end
 ```
 
-# infobox(message:String, title:String) -> Void
+## infobox(message:String, title:String) -> Void
 ### Makes a default message box, similar to the "window.alert()" function in [Application](https://github.com/GhostglowDev/Ghost-s-Utilities/wiki/Application).
 
 * `message`: The message inside the box.
@@ -44,7 +48,7 @@ function onSongStart()
 end
 ```
 
-# qbox(message:String, title:String, yesFunction:String, whatToRun:String, onTop:Bool) -> Void
+## qbox(message:String, title:String, yesFunction:String, whatToRun:String, onTop:Bool) -> Void
 ### Similar to infobox, only this is a question box and triggers something when you press "yes".
 
 * `message`: The message inside the box.
@@ -62,7 +66,7 @@ function onSongStart()
 end
 ```
 
-# runNircmdScript(script:String) -> Void
+## runNircmdScript(script:String) -> Void
 ### Runs a Nircmd script containing commands. (for now, must be in a subfolder of where nircmd is)
 
 * `script`: The filepath of the script, starting in the 'nircmd' folder.
@@ -74,7 +78,7 @@ function onCreate()
 end
 ```
 
-# turnMonitorOff() -> Void
+## turnMonitorOff() -> Void
 ### Turns your monitor off, what more is there to it? (Use at your own risk)
 
 ### Example: 
@@ -84,17 +88,17 @@ function onGameOver()
 end
 ```
 
-# exitwin(shutdownType:String, additionalOption:String) -> Void
+## exitwin(shutdownType:String, additionalOption:String) -> Void
 ### Terminates the current session of Windows. (Use at your own risk)
 
 * `shutdownType`: can be:
-* 'logoff' - Logs off the current user and displays the log-on dialog to allow another user to log-in.
-* 'reboot' - Performs a reboot.
-* 'poweroff' - Shut down the entire system, and then turns off the power. (only if your pc supports this)
-* 'shutdown' - Shuts down the entire system and reboots, only it doesn't turn off the power.
-* `additionalOption`: can be:
-* 'force' - Terminates all running applications, no question. This can cause an application to lose data, so use it with care.
-* 'forceifhung' - Only terminates the application IF its not responding (only on Windows 2000 or XP).
+  - 'logoff' - Logs off the current user and displays the log-on dialog to allow another user to log-in.
+  - 'reboot' - Performs a reboot.
+  - 'poweroff' - Shut down the entire system, and then turns off the power. (only if your pc supports this)
+  - 'shutdown' - Shuts down the entire system and reboots, only it doesn't turn off the power.
+* `additionalOption`: can be: 
+  - 'force' - Terminates all running applications, no question. This can cause an application to lose data, so use it with care. 
+  - 'forceifhung' - Only terminates the application IF its not responding (only on Windows 2000 or XP).
 
 ### Example: 
 ```lua
@@ -105,14 +109,14 @@ function onNoteMiss()
 end
 ```
 
-# initshutdown(message:String, timeOutInSeconds:Int, shutdownType:String) -> Void
+## initshutdown(message:String, timeOutInSeconds:Int, shutdownType:String) -> Void
 ### Initiates a system shutdown. (Use at your own risk)
 
 * `message`: The message displayed before the the shutdown.
 * `timeOutInSeconds`: How many seconds it takes before the shutdown, gives you a chance to close it.
 * `shutdownType`: can be:
-* 'reboot' - Performs a reboot.
-* 'force' - Terminates all running applications, no question. This can cause an application to lose data, so use it with care.
+  - 'reboot' - Performs a reboot.
+  - 'force' - Terminates all running applications, no question. This can cause an application to lose data, so use it with care.
 
 ### Example: 
 ```lua
@@ -123,14 +127,14 @@ function onGameOver()
 end
 ```
 
-# performMonitorAction(action:String) -> Void
+## performMonitorAction(action:String) -> Void
 ### Performs a monitor action. (Use at your own risk)
 
 * `action`: The action to be performed:
-* 'off' - Turns the monitor off.
-* 'async_off' - Turn off the monitor. Use this value if Nircmd remains in memory when using monitor off. 
-* 'on' - Turns on the monitor.
-* 'low' - Set the monitor to low power mode/state.
+  - 'off' - Turns the monitor off.
+  - 'async_off' - Turn off the monitor. Use this value if Nircmd remains in memory when using monitor off. 
+  - 'on' - Turns on the monitor.
+  - 'low' - Set the monitor to low power mode/state.
 
 ### Example: 
 ```lua
