@@ -1,6 +1,7 @@
 ```lua
-local clr = require "ghostutil.Color"
+local clr = require "ghostutil.color"
 ```
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/color.lua)</sup>
 
 # Color Variables
 ### Variables for each color
