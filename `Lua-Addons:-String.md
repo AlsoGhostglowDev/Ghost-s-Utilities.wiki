@@ -1,6 +1,7 @@
 ```lua
 local string = require "ghostutil.lua-addons.string"
 ```
+<sup>[See source code](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/blob/2.1/ghostutil/lua-addons/string.lua)</sup>
 
 ## split(str:String, delimeter:String) -> Array[Null[String]]
 ### Splits the string with the `delimeter` to a table of strings. If fails, returns an empty table
