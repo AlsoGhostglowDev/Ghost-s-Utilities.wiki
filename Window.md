@@ -327,7 +327,7 @@ window.setIcon('icon')
 alert(title: string, message: string): void
 ```
 Sends an alert to the user. <br>
-<sub>For a more advanced use, check out <a href="(TBA)"><b><code>cpp.makeMessageBox</code></b></a>.</sub>
+<sub>For a more advanced use, check out <a href="https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/CPP"><b><code>cpp.makeMessageBox</code></b></a>.</sub>
 
 **Parameters:**
 - `title`: The alert's window title.
@@ -414,7 +414,7 @@ Exits the current window. <br>
 ---
 
 <p align="center">
-<sub><b>GhostUtil 3.0.0</b> • <b>Docs 3.0.0</b>, Revision 1</sub> <br><br>
+<sub><b>GhostUtil 3.0.0</b> • <b>Docs 3.0.0</b>, Revision 2</sub> <br><br>
 <sub><i>
 a Lua Library made by GhostglowDev; for <a href='https://github.com/ShadowMario/FNF-PsychEngine'>Psych Engine</a> <br>
 © 2025 <a href='https://github.com/AlsoGhostglowDev'>GhostglowDev</a> — <a href='https://github.com/AlsoGhostglowDev/Ghost-s-Utilities'>Ghost's Utilities</a> <br>
