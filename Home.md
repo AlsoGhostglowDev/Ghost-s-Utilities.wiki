@@ -1,37 +1,63 @@
-# GhostUtil Wiki
-### Do not use 0.7.1h, It's broken!
+<img width="1200" height="100" alt="ghostutil-wide-wikipage-home" src="https://github.com/user-attachments/assets/766b0965-6204-4a25-84a0-b35c2edd71b5" />
 
-## Quick Travel
+## Welcome to GhostUtil's Wiki Homepage
+Here is the documentation on how all the functions and variables on each and every module have. <br>
 
-### LUA Addons:
-* [Math](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/%60Lua-Addons:-Math)
-* [String](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/%60Lua-Addons:-String)
-* [Table](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/%60Lua-Addons:-Table)
+## Modules:
+### Top Level
+- [**`backwards-compat.lua`**]()
+- [**`color.lua`**]()
+- [**`cpp.lua`**]()
+- [**`debug.lua`**]()
+- [**`file.lua`**]()
+- [**`github.lua`**]()
+- [**`modchart.lua`**]()
+- [**`outdate-handler.lua`**]()
+- [**`shader.lua`**]()
+- [**`util.lua`**]()
+- [**`web.lua`**]()
+- [**`window.lua`**]()
 
-### Utilities:
-* **[Color](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/Color)**
-* **[Debug](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/Debug)**
-* **[Desktop](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/Desktop)**
-* **[File](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/File)**
-* **[Game](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/Game)**
-* **Media** - Coming Soon
-* **[Modcharts](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/Modcharts)**
-* **[Outdate Handler](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/Outdate-Handler)**
-* **[Utility](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/Utility)**
-* **[Web](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/Web)**
-* **[Window](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/Window)**
+### Backend
+- [**`helper.lua`**]()
+- [**`dkjson.lua`**](http://dkolf.de/dkjson-lua/documentation)
 
-### Backend:
-* **[Helper](https://github.com/AlsoGhostglowDev/Ghost-s-Utilities/wiki/%60Backend:-Helper)**
+### Lua Addons
+- [**`table.lua`**]()
+- [**`string.lua`**]()
+- [**`math.lua`**]()
 
-## Notes
-* `?param` means it's an optional parameter
-* Format: `function(param1:Type|AlternativeType, ?param2:Type = DefaultValue, ?param3:Array[Type]) -> Returns`
-* Error format: `(script_directory):GhostUtil: (function):(parameter): (error)`
+<br>
 
-## Solutions
-### Why wont `window` work on me? (<2.0)
-Try adding `window.init()` on `onCreatePost()` (or `onCreate()`)
+---
 
-## Wiki Info
-This wiki was last updated when GhostUtil 2.1 was released.
+## Information
+
+> [!CAUTION]
+> Please be reminded that Psych Engine versions that aren't tested by the **GhostUtil Unit Test** might not work as expected.
+
+> [!IMPORTANT]
+> This documentation is documenting the functions that exists from **GhostUtil 3.0** and above <b><u>only</u></b>. <span style="color:red">Older versions of Ghost's Utilities are no longer supported.</span>
+
+### Questions:
+
+If you have any questions, contact `ghostglowdev` *(me)* in **Discord**! <br>
+Before asking questions, make sure to check out the [**FAQ**]() for **answers on common questions**.
+
+### Credits:
+- **GhostglowDev** (wiki structure & documentation)
+- **TBar09** (cpp.lua & github.lua documentation)
+- **David Kolf** (dkjson.lua documentation)
+
+<br>
+
+---
+
+<p align="center">
+<sub><b>GhostUtil 3.0.0</b> • <b>Docs 3.0.0</b>, Revision 1</sub> <br><br>
+<sub><i>
+a Lua Library made by GhostglowDev; for <a href='https://github.com/ShadowMario/FNF-PsychEngine'>Psych Engine</a> <br>
+© 2025 <a href='https://github.com/AlsoGhostglowDev'>GhostglowDev</a> — <a href='https://github.com/AlsoGhostglowDev/Ghost-s-Utilities'>Ghost's Utilities</a> <br>
+Licensed under the <a href='https://opensource.org/license/mit'>MIT License</a>.
+</sub></i>
+</p>
