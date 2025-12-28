@@ -1,4 +1,4 @@
-<img width="1200" height="100" alt="ghostutil-wide-wikipage-home" src="https://github.com/user-attachments/assets/766b0965-6204-4a25-84a0-b35c2edd71b5" />
+<img src="https://github.com/user-attachments/assets/766b0965-6204-4a25-84a0-b35c2edd71b5" />
 
 ## Welcome to GhostUtil's Wiki Homepage
 Here is the documentation on how all the functions and variables on each and every module have. <br>
